@@ -88,6 +88,9 @@ sudo python setup.py install
 
 # You may need to comment out python package dependencies in setup.py like as follows:
 # 21: #   'dill==0.2.7.1',
+
+cd models/graph/cmu
+bash download.sh
 ```
 
 #### other packages
