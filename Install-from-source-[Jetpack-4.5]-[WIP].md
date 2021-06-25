@@ -55,6 +55,9 @@ sudo update-alternatives --install /usr/bin/llvm-config llvm-config /usr/bin/llv
 
 # the latest numba has some tbb version mismatch issues
 sudo pip3 install numba==0.45.0
+
+# swig required for building pafprocess
+sudo apt install swig
 ```
 
 ```bash
