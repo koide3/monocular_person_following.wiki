@@ -43,7 +43,7 @@ sudo pip3 install --pre --extra-index-url https://developer.download.nvidia.com/
 #### ROS
 
 Because tensorflow wheel for python2 no longer be provided, you need to use python3 and ROS noetic  
-Jetpack still remains on Ubuntu 18.04 and you need to build ROS noetic from source
+Jetpack still remains on Ubuntu 18.04 and **you need to build ROS noetic from source**
 
 ROS noetic installation adapted from https://github.com/dusty-nv/jetson-containers/blob/master/Dockerfile.ros.noetic
 
