@@ -1,5 +1,7 @@
 ### Install from source
 
+Tested on Jetson Xavier with Jetpack 4.5
+
 #### Update system
 
 ```bash
