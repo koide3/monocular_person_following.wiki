@@ -56,9 +56,9 @@ git clone https://github.com/koide3/tf-pose-estimation
 
 # Follow the official installation instruction
 cd tf-pose-estimation
-sudo pip install -r requirements.txt
+sudo pip3 install -r requirements.txt
 
-# In case you meet scipy install issue
+# In case you met scipy build issue
 # sudo apt-get install gfortran
 
 cd tf_pose/pafprocess
