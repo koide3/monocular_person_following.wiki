@@ -47,18 +47,7 @@ See http://wiki.ros.org/kinetic/Installation/Ubuntu
 #### tf-pose-estimation
 
 ```bash
-# llvmlite requires llvm >= 7.0
-# for Xavier
-sudo apt install llvm-7.0
-
-# for TX2 with Jetpack 3.3
-mkdir ~/libs && cd ~/libs
-wget http://releases.llvm.org/7.0.1/llvm-7.0.1.src.tar.xz
-tar xvf tar xvf llvm-7.0.1.src.tar.xz
-cd llvm-7.0.1.src && mkdir build && cd build
-cmake -DCMAKE_BUILD_TYPE=Release -DLLVM_USE_LINKER=gold -DCMAKE_INSTALL_PREFIX=/usr/local ..
-make -j6
-sudo make install
+sudo apt install llvm-10
 ```
 
 ```bash
