@@ -1,3 +1,6 @@
+**!! This installation instruction no longer work for the latest Jetpack !!**  
+
+
 ### Install from source
 
 We tested this package on TX2/Jetpack 3.3 and Xavier/Jetpack 4.2.
