@@ -18,10 +18,10 @@ sudo apt-get install libflann-dev libopenblas-base libopenblas-dev
 ```bash
 mkdir ~/libs && cd ~/libs
 
-wget http://dlib.net/files/dlib-19.17.tar.bz2
-tar xvf dlib-19.17.tar.bz2
+wget http://dlib.net/files/dlib-19.22.tar.bz2
+tar xvf dlib-19.22.tar.bz2
 
-echo "export DLIB_ROOT=~/libs/dlib-19.17" >> ~/.bashrc
+echo "export DLIB_ROOT=~/libs/dlib-19.22" >> ~/.bashrc
 source ~/.bashrc
 ```
 
@@ -40,7 +40,7 @@ sudo pip3 install --pre --extra-index-url https://developer.download.nvidia.com/
 
 #### ROS
 
-See http://wiki.ros.org/kinetic/Installation/Ubuntu
+See http://wiki.ros.org/melodic/Installation/Ubuntu
 
 !! Install tensorflow before ROS otherwise you see some dependency issues...
 
