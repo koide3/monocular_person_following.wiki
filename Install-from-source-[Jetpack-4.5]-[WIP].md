@@ -62,10 +62,10 @@ sudo pip3 install -r requirements.txt
 # sudo apt-get install gfortran
 
 cd tf_pose/pafprocess
-swig -python -c++ pafprocess.i && python setup.py build_ext --inplace
+swig -python -c++ pafprocess.i && python3 setup.py build_ext --inplace
 
 cd ../..
-sudo python setup.py install
+sudo python3 setup.py install
 
 # You may need to comment out python package dependencies in setup.py like as follows:
 # 21: #   'dill==0.2.7.1',
