@@ -49,7 +49,7 @@ See http://wiki.ros.org/melodic/Installation/Ubuntu
 #### tf-pose-estimation
 
 ```bash
-# LLVM required for installing llvmlite
+# llvm-config required for installing llvmlite
 sudo apt install llvm-10
 sudo update-alternatives --install /usr/bin/llvm-config llvm-config /usr/bin/llvm-config-10 50
 ```
