@@ -87,13 +87,16 @@ bash download.sh
 #### other packages
 
 ```bash
+sudo apt-get install ros-melodic-image-transport ros-melodic-image-transport-plugins ros-melodic-image-proc
+
 cd catkin_ws/src
 git clone https://github.com/koide3/open_face_recognition.git
 git clone https://github.com/koide3/ccf_person_identification.git
 git clone https://github.com/koide3/monocular_people_tracking.git --recursive
 git clone https://github.com/koide3/monocular_person_following.git
 
-sudo apt-get install ros-melodic-image-transport ros-melodic-image-transport-plugins ros-melodic-image-proc
+cd ..
+catkin_make -DCMAKE_BUILD_TYPE=Release
 ```
 
 
