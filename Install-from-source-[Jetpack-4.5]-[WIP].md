@@ -85,7 +85,7 @@ git clone https://github.com/koide3/ccf_person_identification.git
 git clone https://github.com/koide3/monocular_people_tracking.git --recursive
 git clone https://github.com/koide3/monocular_person_following.git
 
-sudo apt-get install ros-kinetic-image-transport ros-kinetic-image-transport-plugins ros-kinetic-image-proc
+sudo apt-get install ros-melodic-image-transport ros-melodic-image-transport-plugins ros-melodic-image-proc
 ```
 
 
