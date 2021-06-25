@@ -52,6 +52,9 @@ See http://wiki.ros.org/melodic/Installation/Ubuntu
 # llvm-config required for installing llvmlite
 sudo apt install llvm-10
 sudo update-alternatives --install /usr/bin/llvm-config llvm-config /usr/bin/llvm-config-10 50
+
+# the latest numba has some tbb version mismatch issues
+sudo pip3 install numba==0.45.0
 ```
 
 ```bash
