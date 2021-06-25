@@ -21,7 +21,7 @@ mkdir ~/libs && cd ~/libs
 wget http://dlib.net/files/dlib-19.17.tar.bz2
 tar xvf dlib-19.17.tar.bz2
 
-echo "export DLIB_ROOT=~/dlib-19.17" >> ~/.bashrc
+echo "export DLIB_ROOT=~/libs/dlib-19.17" >> ~/.bashrc
 source ~/.bashrc
 ```
 
