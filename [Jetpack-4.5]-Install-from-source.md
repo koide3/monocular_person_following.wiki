@@ -2,6 +2,9 @@
 
 Tested on Jetson Xavier with Jetpack 4.5.1
 
+This installation process may take a few hours and force you to build and install ROS noetic from source  
+We strongly recommend using our docker image ```koide3/monocular_person_following:jp45```
+
 #### Update system
 
 ```bash
@@ -57,6 +60,7 @@ sudo apt install git cmake build-essential curl wget gnupg2 lsb-release ca-certi
   libpython3-dev python3-rosdep python3-rosinstall-generator python3-vcstool build-essential
 sudo rosdep init && rosdep update
 
+sudo apt install python-genmsg
 
 sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
 curl -s https://raw.githubusercontent.com/ros/rosdistro/master/ros.asc | sudo apt-key add -
