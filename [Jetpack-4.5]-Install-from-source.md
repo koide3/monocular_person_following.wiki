@@ -101,37 +101,3 @@ git clone https://github.com/koide3/monocular_person_following.git
 cd ..
 catkin_make -DCMAKE_BUILD_TYPE=Release
 ```
-
-
-#### CSI camera driver [Optional]
-
-```bash
-cd catkin_ws/src
-git clone https://github.com/peter-moran/jetson_csi_cam
-git clone https://github.com/ros-drivers/gscam
-
-sudo apt-get install gstreamer1.0-tools libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev libgstreamer-plugins-good1.0-dev
-```
-
-In case images are flipped, modify "jetson_csi_cam.launch" as follows:
-
-```bash
-nvvidconv flip-method=0 ! video/x-raw, format=(string)BGRx ! videoconvert ! video/x-raw, format=(string)BGR" />
-```
-
-#### P3AT/DX robot driver [Optional]
-
-```bash
-cd catkin_ws/src
-git clone https://github.com/amor-ros-pkg/rosaria.git
-git clone http://github.com/reedhedges/AriaCoda
-
-cd AriaCoda
-sudo make install
-cd /usr/local/Aria
-make clean
-make -j4
-
-cd ~/catkin_ws
-catkin_make -force_cmake
-```
