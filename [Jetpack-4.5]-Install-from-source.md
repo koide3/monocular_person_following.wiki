@@ -66,9 +66,12 @@ sudo ln -s /usr/lib/aarch64-linux-gnu/libboost_python3.so /usr/lib/aarch64-linux
 
 mkdir ~/libs/ros_catkin_ws && cd ~/libs/ros_catkin_ws
 rosinstall_generator ${ROS_PKG} vision_msgs --rosdistro ${ROS_DISTRO} --deps --tar > ${ROS_DISTRO}-${ROS_PKG}.rosinstall
+
 mkdir src
 vcs import --input ${ROS_DISTRO}-${ROS_PKG}.rosinstall ./src
+
 sudo apt-get update
+
 rosdep install --from-paths ./src --ignore-packages-from-source --rosdistro ${ROS_DISTRO} --skip-keys python3-pykdl -y
 python3 ./src/catkin/bin/catkin_make_isolated --install --install-space ${ROS_ROOT} -DCMAKE_BUILD_TYPE=Release
 ```
