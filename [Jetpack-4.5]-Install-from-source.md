@@ -40,7 +40,7 @@ sudo pip3 install -U numpy==1.19.4 future==0.18.2 mock==3.0.5 h5py==2.10.0 keras
 sudo pip3 install --pre --extra-index-url https://developer.download.nvidia.com/compute/redist/jp/v45 "tensorflow<2"
 ```
 
-#### ROS
+#### ROS noetic
 
 Because tensorflow wheel for python2 no longer be provided, you need to use python3 and ROS noetic  
 Jetpack still remains on Ubuntu 18.04 and **you need to build ROS noetic from source**
