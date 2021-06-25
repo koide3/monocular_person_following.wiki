@@ -1,4 +1,5 @@
 **!! This installation instruction no longer work for the latest Jetpack !!**  
+** See the updated instruction: https://github.com/koide3/monocular_person_following/wiki/%5BJetpack-4.5%5D-Install-from-source **
 
 
 ### Install from source
