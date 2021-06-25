@@ -89,7 +89,7 @@ bash download.sh
 ```bash
 sudo apt-get install ros-melodic-image-transport ros-melodic-image-transport-plugins ros-melodic-image-proc
 
-# To deal with cv_bridge include directory isssue
+# To deal with cv_bridge's improper include directory isssue
 sudo ln -s /usr/include/opencv4/opencv2/ /usr/include/opencv
 
 cd catkin_ws/src
