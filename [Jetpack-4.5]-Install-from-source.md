@@ -46,6 +46,12 @@ See http://wiki.ros.org/melodic/Installation/Ubuntu
 
 !! Install tensorflow before ROS otherwise you see some dependency issues...
 
+```bash
+sudo apt-get install python3-rosdep python3-rosinstall-generator python3-vcstool build-essential
+
+```
+
+
 #### tf-pose-estimation
 
 ```bash
