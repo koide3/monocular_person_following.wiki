@@ -42,13 +42,35 @@ sudo pip3 install --pre --extra-index-url https://developer.download.nvidia.com/
 
 #### ROS
 
-See http://wiki.ros.org/melodic/Installation/Ubuntu
+Because tensorflow wheel for python2 no longer be provided, you need to use python3 and ROS noetic  
+Jetpack still remains on Ubuntu 18.04 and you need to build ROS noetic from source
 
-!! Install tensorflow before ROS otherwise you see some dependency issues...
+ROS noetic installation adapted from https://github.com/dusty-nv/jetson-containers/blob/master/Dockerfile.ros.noetic
 
 ```bash
-sudo apt-get install python3-rosdep python3-rosinstall-generator python3-vcstool build-essential
+export ROS_PKG=desktop
+export ROS_DISTRO=noetic
+export ROS_ROOT=/opt/ros/${ROS_DISTRO}
+export ROS_PYTHON_VERSION=3
 
+sudo apt install git cmake build-essential curl wget gnupg2 lsb-release ca-certificates \
+  libpython3-dev python3-rosdep python3-rosinstall-generator python3-vcstool build-essential
+
+sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
+curl -s https://raw.githubusercontent.com/ros/rosdistro/master/ros.asc | sudo apt-key add -
+
+sudo rosdep init && rosdep update
+
+sudo ln -s /usr/lib/aarch64-linux-gnu/libboost_python3.a /usr/lib/aarch64-linux-gnu/libboost_python37.a
+sudo ln -s /usr/lib/aarch64-linux-gnu/libboost_python3.so /usr/lib/aarch64-linux-gnu/libboost_python37.so
+
+mkdir ~/libs/ros_catkin_ws && cd ~/libs/ros_catkin_ws
+rosinstall_generator ${ROS_PKG} vision_msgs --rosdistro ${ROS_DISTRO} --deps --tar > ${ROS_DISTRO}-${ROS_PKG}.rosinstall
+mkdir src
+vcs import --input ${ROS_DISTRO}-${ROS_PKG}.rosinstall ./src
+sudo apt-get update
+rosdep install --from-paths ./src --ignore-packages-from-source --rosdistro ${ROS_DISTRO} --skip-keys python3-pykdl -y
+python3 ./src/catkin/bin/catkin_make_isolated --install --install-space ${ROS_ROOT} -DCMAKE_BUILD_TYPE=Release
 ```
 
 
