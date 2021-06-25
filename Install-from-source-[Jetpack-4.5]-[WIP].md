@@ -90,7 +90,7 @@ bash download.sh
 sudo apt-get install ros-melodic-image-transport ros-melodic-image-transport-plugins ros-melodic-image-proc
 
 # To deal with cv_bridge's improper include directory isssue
-sudo ln -s /usr/include/opencv4/opencv2/ /usr/include/opencv
+sudo ln -s /usr/include/opencv4 /usr/include/opencv
 
 cd catkin_ws/src
 git clone https://github.com/koide3/open_face_recognition.git
