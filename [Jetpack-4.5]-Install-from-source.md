@@ -55,11 +55,11 @@ export ROS_PYTHON_VERSION=3
 
 sudo apt install git cmake build-essential curl wget gnupg2 lsb-release ca-certificates \
   libpython3-dev python3-rosdep python3-rosinstall-generator python3-vcstool build-essential
+sudo rosdep init && rosdep update
+
 
 sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
 curl -s https://raw.githubusercontent.com/ros/rosdistro/master/ros.asc | sudo apt-key add -
-
-sudo rosdep init && rosdep update
 
 sudo ln -s /usr/lib/aarch64-linux-gnu/libboost_python3.a /usr/lib/aarch64-linux-gnu/libboost_python37.a
 sudo ln -s /usr/lib/aarch64-linux-gnu/libboost_python3.so /usr/lib/aarch64-linux-gnu/libboost_python37.so
@@ -73,7 +73,7 @@ vcs import --input ${ROS_DISTRO}-${ROS_PKG}.rosinstall ./src
 sudo apt-get update
 
 rosdep install --from-paths ./src --ignore-packages-from-source --rosdistro ${ROS_DISTRO} --skip-keys python3-pykdl -y
-python3 ./src/catkin/bin/catkin_make_isolated --install --install-space ${ROS_ROOT} -DCMAKE_BUILD_TYPE=Release
+sudo python3 ./src/catkin/bin/catkin_make_isolated --install --install-space ${ROS_ROOT} -DCMAKE_BUILD_TYPE=Release
 ```
 
 
