@@ -1,6 +1,6 @@
 ### Install from source
 
-Tested on Jetson Xavier with Jetpack 4.5
+Tested on Jetson Xavier with Jetpack 4.5.1
 
 #### Update system
 
