@@ -1,7 +1,8 @@
 ### tf tree
 
-Transformations between "odom" <-> "base_footprint" <--> "base_link" <--> "camera's frame" have to be defined.
-[[example]](data/imgs/frames.png)
+Transformations between "odom" <-> "base_footprint" <--> "base_link" <--> "camera's frame" are needed to be defined. [[example]](https://user-images.githubusercontent.com/31344317/123415204-e329ce80-d5ef-11eb-97e9-3d80e7d7d192.png)
+
+
 
 ### camera calibration
 
