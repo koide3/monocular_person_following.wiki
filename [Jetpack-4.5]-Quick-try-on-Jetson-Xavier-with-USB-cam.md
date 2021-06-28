@@ -30,7 +30,7 @@ Note: Although the module would somehow work, it's better to replace the paramet
 ```bash
 sudo docker pull koide3/monocular_person_following:jp45
 ```
-Note: You can build the image from [source](https://github.com/koide3/monocular_person_following/tree/master/docker/jp45) instead if you want, but the build would take a few hours.
+Note: You can build the image from [source](https://github.com/koide3/monocular_person_following/tree/master/docker/jp45) instead if you want, but the build may take a few hours.
 
 ## Launch
 
