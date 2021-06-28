@@ -1,3 +1,5 @@
+Tested on a clean Jetson Xavier with Jetpack 4.5
+
 ## Setup Camera Info
 
 Create ```~/.ros/camera_info/top_front_camera.yaml``` and write the following:  
