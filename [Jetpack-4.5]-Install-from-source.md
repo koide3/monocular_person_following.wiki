@@ -1,14 +1,17 @@
 # This document is WIP
 
-## Install from source
+## Important Note
 
-Tested on Jetson Xavier with Jetpack 4.5.1  
-
-This installation process may take a few hours and force you to **build and install ROS noetic from source**  
-We strongly recommend using docker image ```koide3/monocular_person_following:jp45```
+**This installation process may take a few hours and force you to build and install ROS noetic from source**  
+**We strongly recommend using docker image ```koide3/monocular_person_following:jp45```**
 
 If you face some unmentioned problems, refer to [the Dockerfile](https://github.com/koide3/monocular_person_following/tree/master/docker/jp45) that describes the complete installation process.
 
+## Environment
+
+Tested on Jetson Xavier with Jetpack 4.5.1  
+
+## Installation
 ### Update system
 
 ```bash
