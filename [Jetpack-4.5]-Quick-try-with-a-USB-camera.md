@@ -1,4 +1,4 @@
-### Setup
+### Setup Camera Info
 
 Create ```~/.ros/camera_info/top_front_camera.yaml``` and write the following:  
 ```yaml
@@ -32,6 +32,7 @@ sudo docker pull koide3/monocular_person_following:jp45
 ```
 Note: You can build the image from source instead (```monocular_person_following/docker/jp45```), but the build would take a few hours.
 
+### Launch
 
 ```bash
 sudo docker run -it --rm \
