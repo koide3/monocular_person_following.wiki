@@ -1,4 +1,4 @@
-Tested on a clean Jetson Xavier with Jetpack 4.5
+Tested on a clean Jetson Xavier with Jetpack 4.5.1
 
 ## Setup Camera Info
 
