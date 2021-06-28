@@ -5,6 +5,7 @@
 - **This installation process takes a few hours and forces you to build and install ROS noetic from source**
 - **We strongly recommend using docker image ```koide3/monocular_person_following:jp45```**
 - If you face some unmentioned problems, refer to [the Dockerfile](https://github.com/koide3/monocular_person_following/tree/master/docker/jp45) that describes the complete installation process.
+- See [this page](https://github.com/koide3/monocular_person_following/wiki/%5BJetpack-4.5%5D-Quick-test-on-Jetson-Xavier-with-USB-cam)
 
 ## Environment
 
