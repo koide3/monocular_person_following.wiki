@@ -34,6 +34,7 @@ Note: You can build the image from source instead (```monocular_person_following
 
 ## Launch
 
+Launch ```usb_cam``` and ```tf_publishers```:
 ```bash
 sudo docker run -it --rm \
                 --net host \
@@ -45,6 +46,7 @@ sudo docker run -it --rm \
                 camera_xyz:="0 0 0.9" camera_rpy:="0 0 0"
 ```
 
+Launch ```tf_openpose``` and ```monocular_person_following```:
 ```bash
 sudo docker run -it --rm \
                 --net host \
@@ -52,4 +54,11 @@ sudo docker run -it --rm \
                 koide3/monocular_person_following:jp45 \
                 roslaunch monocular_person_following jetson_person_following.launch \
                 camera_name:=/top_front_camera/qhd
+```
+
+Visualization:
+```bash
+cd /tmp
+wget https://github.com/koide3/monocular_person_following/raw/master/rviz/monocular_person_following.rviz
+rviz -d monocular_person_following.rviz
 ```
