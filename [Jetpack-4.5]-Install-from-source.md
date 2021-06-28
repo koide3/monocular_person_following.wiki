@@ -1,28 +1,28 @@
 # This document is WIP
 
-### Install from source
+## Install from source
 
 Tested on Jetson Xavier with Jetpack 4.5.1  
 
-This installation process may take a few hours and force you to build and install ROS noetic from source  
+This installation process may take a few hours and force you to **build and install ROS noetic from source**  
 We strongly recommend using docker image ```koide3/monocular_person_following:jp45```
 
 If you face some unmentioned problems, refer to [the Dockerfile](https://github.com/koide3/monocular_person_following/tree/master/docker/jp45) that describes the complete installation process.
 
-#### Update system
+### Update system
 
 ```bash
 sudo apt-get update
 sudo apt-get upgrade
 ```
 
-#### Flann & OpenBlas
+### Flann & OpenBlas
 
 ```bash
 sudo apt-get install libflann-dev libopenblas-base libopenblas-dev
 ```
 
-#### dlib
+### dlib
 
 ```bash
 mkdir ~/libs && cd ~/libs
@@ -34,7 +34,7 @@ echo "export DLIB_ROOT=~/libs/dlib-19.22" >> ~/.bashrc
 source ~/.bashrc
 ```
 
-#### tensorflow 1.x
+### tensorflow 1.x
 
 Follow NVIDIA's official instruction: https://docs.nvidia.com/deeplearning/frameworks/install-tf-jetson-platform/index.html
 
@@ -47,7 +47,7 @@ sudo pip3 install -U numpy==1.19.4 future==0.18.2 mock==3.0.5 h5py==2.10.0 keras
 sudo pip3 install --pre --extra-index-url https://developer.download.nvidia.com/compute/redist/jp/v45 "tensorflow<2"
 ```
 
-#### ROS noetic
+### ROS noetic
 
 Because tensorflow wheel for python2 no longer be provided, you need to use python3 and ROS noetic  
 Jetpack still remains on Ubuntu 18.04 and **you need to build ROS noetic from source**
@@ -86,7 +86,7 @@ sudo python3 ./src/catkin/bin/catkin_make_isolated --install --install-space ${R
 ```
 
 
-#### tf-pose-estimation
+### tf-pose-estimation
 
 ```bash
 # llvm-config required for installing llvmlite
@@ -124,7 +124,7 @@ cd models/graph/cmu
 bash download.sh
 ```
 
-#### other packages
+### other packages
 
 ```bash
 sudo apt-get install ros-melodic-image-transport ros-melodic-image-transport-plugins ros-melodic-image-proc
