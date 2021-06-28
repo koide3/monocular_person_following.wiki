@@ -6,7 +6,7 @@ Transformations between "odom" <-> "base_footprint" <--> "base_link" <--> "camer
 
 ### camera calibration
 
-Make sure that the intrinsic and extrinsic parameters of your camera have been calibrated. You have to be able to subscribe the intrinsic parameters on *camera_info* topic, and a proper transformation between "camera_frame" and "base_footprint" via tf.
+Make sure that the intrinsic and extrinsic parameters of your camera have been calibrated. You have to be able to subscribe the intrinsic parameters on *camera_info* topic, and a proper transformation between "camera_frame" and "base_footprint" must be available on tf.
 
 ## Start
 
