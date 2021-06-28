@@ -37,8 +37,19 @@ Note: You can build the image from source instead (```monocular_person_following
 ```bash
 sudo docker run -it --rm \
                 --net host \
-                --gpus all \
                 --device /dev/video0:/dev/video0 \
                 -v $(realpath ~/.ros/camera_info):/root/.ros/camera_info \
-                koide3/monocular_person_following:jp45
+                koide3/monocular_person_following:jp45 \
+                roslaunch monocular_person_following start_robot.launch \ 
+                webcam:=true publish_dummy_frames:=true \
+                camera_xyz:="0 0 0.9" camera_rpy:="0 0 0"
+```
+
+```bash
+sudo docker run -it --rm \
+                --net host \
+                --gpus all \
+                koide3/monocular_person_following:jp45 \
+                roslaunch monocular_person_following jetson_person_following.launch \
+                camera_name:=/top_front_camera/qhd
 ```
