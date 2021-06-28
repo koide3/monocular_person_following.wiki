@@ -1,6 +1,6 @@
 ### Setup
 
-Create ```~/.ros/camera_info/top_front_camera.yaml``` and write in the following:  
+Create ```~/.ros/camera_info/top_front_camera.yaml``` and write the following:  
 ```yaml
 image_width: 1920
 image_height: 1080
