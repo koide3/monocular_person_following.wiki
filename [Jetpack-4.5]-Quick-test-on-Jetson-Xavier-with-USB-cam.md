@@ -1,4 +1,4 @@
-Tested on a clean Jetson Xavier with Jetpack 4.5.1
+Tested on a clean Jetson Xavier (Jetpack 4.5.1) with ROS melodic
 
 ## Setup Camera Info
 
