@@ -23,7 +23,7 @@ projection_matrix:
   cols: 4
   data: [637.4007568359375, 0, 938.8160461941588, 0, 0, 683.8585815429688, 619.8708349350127, 0, 0, 0, 1, 0]
 ```
-Note: Although the module would somehow work, it's better to replace the parameters with that of your camera of course.
+Note: Although the module would somehow work, it's better to replace the parameters with that of your camera, of course.
 
 ## Docker image
 
