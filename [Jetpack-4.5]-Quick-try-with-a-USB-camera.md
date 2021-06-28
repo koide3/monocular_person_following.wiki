@@ -1,4 +1,4 @@
-### Setup Camera Info
+## Setup Camera Info
 
 Create ```~/.ros/camera_info/top_front_camera.yaml``` and write the following:  
 ```yaml
@@ -25,14 +25,14 @@ projection_matrix:
 ```
 Note: Although the module would somehow work, it's better to replace the camera parameters with that of your camera of course.
 
-### Docker image
+## Docker image
 
 ```bash
 sudo docker pull koide3/monocular_person_following:jp45
 ```
 Note: You can build the image from source instead (```monocular_person_following/docker/jp45```), but the build would take a few hours.
 
-### Launch
+## Launch
 
 ```bash
 sudo docker run -it --rm \
