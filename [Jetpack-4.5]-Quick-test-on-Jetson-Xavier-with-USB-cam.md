@@ -36,6 +36,11 @@ Note: You can build the image from [source](https://github.com/koide3/monocular_
 
 ## Launch
 
+Start ```roscore```
+```bash
+roscore
+```
+
 Launch ```usb_cam``` and ```tf_publishers```:
 ```bash
 sudo docker run -it --rm \
