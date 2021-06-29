@@ -1,4 +1,6 @@
-Tested on a clean Jetson Xavier (Jetpack 4.5.1) with ROS melodic
+Tested on 
+- Jetson Xavier (Jetpack 4.5.1) with ROS melodic
+- Ubuntu 20.04 with CUDA 11.2 (CUDA >= 10.2 required)
 
 ## Setup Camera Info
 
@@ -29,9 +31,16 @@ Note: Although the module would somehow work, it's better to replace the paramet
 
 ## Docker image
 
+### Jetpack
 ```bash
 sudo docker pull koide3/monocular_person_following:jp45
 ```
+
+### Desktop
+```bash
+sudo docker pull koide3/monocular_person_following:noetic
+```
+
 Note: You can build the image from [source](https://github.com/koide3/monocular_person_following/tree/master/docker/jp45) instead, but the build may take a few hours.
 
 ## Launch
@@ -41,6 +50,14 @@ Start ```roscore```
 roscore
 ```
 
+Visualization:
+```bash
+cd /tmp
+wget https://github.com/koide3/monocular_person_following/raw/master/rviz/monocular_person_following.rviz
+rviz -d monocular_person_following.rviz
+```
+
+### Jetpack
 Launch ```usb_cam``` and ```tf_publishers```:
 ```bash
 sudo docker run -it --rm \
@@ -60,9 +77,22 @@ sudo docker run -it --rm \
                 roslaunch monocular_person_following jetson_person_following.launch camera_name:=/top_front_camera/qhd
 ```
 
-Visualization:
+### Desktop
+Launch ```usb_cam``` and ```tf_publishers```:
 ```bash
-cd /tmp
-wget https://github.com/koide3/monocular_person_following/raw/master/rviz/monocular_person_following.rviz
-rviz -d monocular_person_following.rviz
+sudo docker run -it --rm \
+                --net host \
+                --device /dev/video0:/dev/video0 \
+                -v $(realpath ~/.ros/camera_info):/root/.ros/camera_info \
+                koide3/monocular_person_following:noetic \
+                roslaunch monocular_person_following start_robot.launch webcam:=true publish_dummy_frames:=true camera_xyz:="0 0 0.9" camera_rpy:="0 0 0"
+```
+
+Launch ```tf_openpose``` and ```monocular_person_following```:
+```bash
+sudo docker run -it --rm \
+                --net host \
+                --gpus all \
+                koide3/monocular_person_following:noetic \
+                roslaunch monocular_person_following jetson_person_following.launch camera_name:=/top_front_camera/qhd allow_growth:=true
 ```
