@@ -98,3 +98,10 @@ sudo docker run -it --rm \
                 koide3/monocular_person_following:noetic \
                 roslaunch monocular_person_following jetson_person_following.launch camera_name:=/top_front_camera/qhd allow_growth:=true
 ```
+
+## Example Video
+![Screenshot_20210629_145104](https://user-images.githubusercontent.com/31344317/123744331-93961c00-d8e9-11eb-9ac5-3177997b840e.jpg)
+
+[[video]](https://drive.google.com/file/d/1xT36DDhFrdYPUyLePlDiaJrz691xl8mv/view?usp=sharing)
+
+You can become the target by rising the right hand
