@@ -43,7 +43,7 @@ sudo docker pull koide3/monocular_person_following:jp45
 sudo docker pull koide3/monocular_person_following:noetic
 ```
 
-Note: You can build the image from [source](https://github.com/koide3/monocular_person_following/tree/master/docker/jp45) instead, but the build may take a few hours.
+Note: You can build the image from [source](https://github.com/koide3/monocular_person_following/tree/master/docker) instead, but the build may take a few hours on a Jetson.
 
 ## Launch
 
