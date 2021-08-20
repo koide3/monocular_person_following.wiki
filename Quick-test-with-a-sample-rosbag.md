@@ -70,7 +70,7 @@ sudo docker run -it --rm \
                 roslaunch monocular_person_following jetson_person_following.launch camera_name:=/top_front_camera/qhd allow_growth:=true
 ```
 
-Play rosbag
+Play rosbag:
 ```
 rosbag play --clock mono00.bag
 ```
