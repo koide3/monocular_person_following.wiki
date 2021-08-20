@@ -52,7 +52,7 @@ wget https://github.com/koide3/monocular_person_following/raw/master/rviz/monocu
 rviz -d monocular_person_following.rviz
 ```
 
-Launch ```usb_cam``` and ```tf_publishers```:
+Launch ```usb_cam``` and ```tf_publishers``` in sim mode:
 ```bash
 sudo docker run -it --rm \
                 --net host \
