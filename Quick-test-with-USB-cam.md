@@ -100,7 +100,7 @@ sudo docker run -it --rm \
 ```
 
 ## Example Video
-![Screenshot_20210629_145104](https://user-images.githubusercontent.com/31344317/123744331-93961c00-d8e9-11eb-9ac5-3177997b840e.jpg)
-[[video]](https://drive.google.com/file/d/1xT36DDhFrdYPUyLePlDiaJrz691xl8mv/view?usp=sharing)
+![Screenshot_20210820_182655](https://user-images.githubusercontent.com/31344317/130212411-b9e72e1f-d44b-4180-acfb-6309067f07bb.jpg)
+[Video](https://youtu.be/xcLGcnBe9XU)
 
 You can become the target by raising the right hand
