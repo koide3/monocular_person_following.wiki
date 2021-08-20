@@ -29,27 +29,23 @@ projection_matrix:
   cols: 4
   data: [637.4007568359375, 0, 938.8160461941588, 0, 0, 683.8585815429688, 619.8708349350127, 0, 0, 0, 1, 0]
 ```
-Note: Although the module would somehow work, it's better to replace the parameters with that of your camera, of course.
 
 ## Docker image
 
-### Jetpack
-```bash
-sudo docker pull koide3/monocular_person_following:jp45
-```
-
-### Desktop
 ```bash
 sudo docker pull koide3/monocular_person_following:noetic
 ```
-
-Note: You can build the image from [source](https://github.com/koide3/monocular_person_following/tree/master/docker) instead, but the build may take a few hours on a Jetson.
 
 ## Launch
 
 Start ```roscore```
 ```bash
 roscore
+```
+
+Set ```use_sim_time``` to ```true```:
+```bash
+rosparam set use_sim_time true
 ```
 
 Visualization:
@@ -59,35 +55,13 @@ wget https://github.com/koide3/monocular_person_following/raw/master/rviz/monocu
 rviz -d monocular_person_following.rviz
 ```
 
-### Jetpack
 Launch ```usb_cam``` and ```tf_publishers```:
 ```bash
 sudo docker run -it --rm \
                 --net host \
-                --device /dev/video0:/dev/video0 \
-                -v $(realpath ~/.ros/camera_info):/root/.ros/camera_info \
-                koide3/monocular_person_following:jp45 \
-                roslaunch monocular_person_following start_robot.launch webcam:=true publish_dummy_frames:=true camera_xyz:="0 0 0.9" camera_rpy:="0 0 0"
-```
-
-Launch ```tf_openpose``` and ```monocular_person_following```:
-```bash
-sudo docker run -it --rm \
-                --net host \
-                --gpus all \
-                koide3/monocular_person_following:jp45 \
-                roslaunch monocular_person_following jetson_person_following.launch camera_name:=/top_front_camera/qhd
-```
-
-### Desktop
-Launch ```usb_cam``` and ```tf_publishers```:
-```bash
-sudo docker run -it --rm \
-                --net host \
-                --device /dev/video0:/dev/video0 \
                 -v $(realpath ~/.ros/camera_info):/root/.ros/camera_info \
                 koide3/monocular_person_following:noetic \
-                roslaunch monocular_person_following start_robot.launch webcam:=true publish_dummy_frames:=true camera_xyz:="0 0 0.9" camera_rpy:="0 0 0"
+                roslaunch monocular_person_following start_robot.launch webcam:=true publish_dummy_frames:=true camera_xyz:="0 0 1.4" camera_rpy:="0 0 0" sim:=true
 ```
 
 Launch ```tf_openpose``` and ```monocular_person_following```:
@@ -99,7 +73,12 @@ sudo docker run -it --rm \
                 roslaunch monocular_person_following jetson_person_following.launch camera_name:=/top_front_camera/qhd allow_growth:=true
 ```
 
-## Example rosbag
+Play rosbag
+```
+rosbag play --clock mono00.bag
+```
+
+## Example video
 ![Screenshot_20210820_182655](https://user-images.githubusercontent.com/31344317/130212411-b9e72e1f-d44b-4180-acfb-6309067f07bb.jpg)
 [Video](https://youtu.be/xcLGcnBe9XU)
 
