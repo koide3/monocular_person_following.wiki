@@ -14,7 +14,7 @@ topics:      /top_front_camera/camera_info            854 msgs    : sensor_msgs/
 
 ## Setup Camera Info
 
-Create ```~/.ros/camera_info/top_front_camera.yaml``` and write the following:  
+Create ```~/.ros/camera_info/top_front_camera.yaml``` and write in the following:  
 ```yaml
 image_width: 1920
 image_height: 1080
