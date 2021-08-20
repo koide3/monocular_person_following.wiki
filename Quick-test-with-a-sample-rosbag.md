@@ -43,13 +43,10 @@ Start ```roscore```
 roscore
 ```
 
-Set ```use_sim_time``` to ```true```:
+Set ```use_sim_time``` to ```true``` and start visualization:
 ```bash
 rosparam set use_sim_time true
-```
 
-Visualization:
-```bash
 cd /tmp
 wget https://github.com/koide3/monocular_person_following/raw/master/rviz/monocular_person_following.rviz
 rviz -d monocular_person_following.rviz
