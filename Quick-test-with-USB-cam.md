@@ -99,7 +99,7 @@ sudo docker run -it --rm \
                 roslaunch monocular_person_following jetson_person_following.launch camera_name:=/top_front_camera/qhd allow_growth:=true
 ```
 
-## Example rosbag
+## Example image
 ![Screenshot_20210820_182655](https://user-images.githubusercontent.com/31344317/130212411-b9e72e1f-d44b-4180-acfb-6309067f07bb.jpg)
 [Video](https://youtu.be/xcLGcnBe9XU)
 
