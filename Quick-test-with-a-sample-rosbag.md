@@ -46,7 +46,7 @@ sudo docker pull koide3/monocular_person_following:noetic
 
 ## Launch
 
-Start ```roscore```
+Start ```roscore```:
 ```bash
 roscore
 ```
