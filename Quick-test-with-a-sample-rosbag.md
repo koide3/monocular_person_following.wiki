@@ -4,6 +4,9 @@ Tested on
 - Jetson Xavier (Jetpack 4.5.1) with ROS melodic
 - Ubuntu 20.04 with CUDA 11.2 (CUDA >= 10.2 required)
 
+## Download rosbag
+[mono00.bag (256MB)](https://drive.google.com/file/d/1U5euziPSDZYUag1L8C1zZDVMyHQ0DDDj/view?usp=sharing)
+
 ## Setup Camera Info
 
 Create ```~/.ros/camera_info/top_front_camera.yaml``` and write the following:  
