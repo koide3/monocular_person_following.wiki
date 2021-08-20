@@ -7,6 +7,11 @@ Tested on
 ## Download rosbag
 [mono00.bag (256MB)](https://drive.google.com/file/d/1U5euziPSDZYUag1L8C1zZDVMyHQ0DDDj/view?usp=sharing)
 
+```
+topics:      /top_front_camera/camera_info            854 msgs    : sensor_msgs/CameraInfo     
+             /top_front_camera/image_raw/compressed   855 msgs    : sensor_msgs/CompressedImage
+```
+
 ## Setup Camera Info
 
 Create ```~/.ros/camera_info/top_front_camera.yaml``` and write the following:  
